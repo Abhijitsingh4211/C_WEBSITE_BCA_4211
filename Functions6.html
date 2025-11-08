@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    FUNCTIONS<br>
+  </head>
+  <body>
+    <pre>
+      #include < stdio.h >
+int swap(int a,int b)
+{
+int swapper;
+swapper=a;
+a=b;
+b=swapper;
+printf("AFTER SWAPPING a=%d b=%d",a,b);
+}
+
+void main() {
+int a,b;
+printf("ENTER THE VALUES :");
+scanf("%d %d",&a,&b);
+printf("\n BEFORE SWAPPING a=%d b=%d\n",a,b);
+swap(a,b);
+}
+</pre><br>
+    
+   <b> THE OUTPUT OF THIS PROGRAM IS:-<br>
+  ENTER THE VALUES :12 23<br>
+BEFORE SWAPPING a=12 b=23<br>
+AFTER SWAPPING a=23 b=12 </b><br>
+  </body>
+</html>

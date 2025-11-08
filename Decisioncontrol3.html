@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    DECISION CONTROL STRUCTURE<br>
+  </head>
+  <body>
+   #include< stdio.h ><br>
+void main()<br>
+{<br>
+    int num;<br>
+    printf("Enter a number:");<br>
+    scanf("%d",&num);<br>
+    if(num > 0 && num < 10)<br>
+    {<br>
+    printf("The number is postive and of single digit");<br>
+    }<br>
+    else if(num > 0 && num < 100)<br>
+    {<br>
+    printf("The number is postive and of double digit");<br>
+    }<br>
+    else if(num > 0 && num < 1000)<br>
+    {<br>
+    printf("The number is postive and of three digit");<br>
+    }<br>
+    else if(num > 0 && num < 10000)<br>
+    {<br>
+    printf("The number is postive and of four digit");<br>
+    }<br>
+    else if(num > 0 && num < 100000)<br>
+    {<br>
+    printf("The number is postive and of five digit");<br>
+    }<br>
+    else if(num < 0 && num > -10)<br>
+    {<br>
+    printf("The number is negative and of single digit");<br>
+    }<br>
+    else if(num < 0 && num > -100)<br>
+    {<br>
+    printf("The number is negative and of double digit");<br>
+    }<br>
+    else if(num < 0 && num > -1000)<br>
+    {<br>
+    printf("The number is negative and of three digit");<br>
+    }<br>
+    else if(num < 0 && num > -10000)<br>
+    {<br>
+    printf("The number is negative and of four digit");<br>
+    }<br>
+    else if(num < 0 && num > -100000)<br>
+    {<br>
+    printf("The number is negative and of five digit");<br>
+    }<br>
+    else<br>
+    {<br>
+    printf("The number is more than 5 digit"); <br>
+    }<br>
+}<br>
+   <b> THE OUTPUT OF THIS PROGRAM IS:-<br>
+   Enter a number: 6<br>
+The number is postive and of one digit<br>
+Enter a number: 76283<br>
+The number is positive and of five digit<br>
+Enter a number: 6893<br>
+The number is postive and of four digit<br>
+Enter a number: 762898<br>
+The number is more than 5 digit<br>
+Enter a number: -6893<br>
+The number is negative and of four digit<br>
+Enter a number: -76289<br>
+The number is negative and of five digit<br>
+</b>

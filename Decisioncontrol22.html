@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    DECISION CONTROL STRUCTURE<br>
+  </head>
+  <body>
+    #include < stdio.h ><br>
+void main()<br>
+{
+int date1,month1,year1,date2,year2,month2;<br>
+printf("ENTER YOUR DOB BY GIVING SPACES BETWEEN THEM (DD MM YYYY): ");<br>
+scanf("%d %d %d",&date1,&month1,&year1);<br>
+printf("ENTER CURRENT DATE BY GIVING SPACES BETWEEN THEM (DD MM YYYY): ");<br>
+scanf("%d %d %d",&date2,&month2,&year2);<br>
+if(((date1>=0 && date1<=31) && (month1>=0 && month1<=12) && (year1>=0 && year1<=2025)) && ((date2>=0 && date2<=31) && (month2>=0 && month2<=12) && (year2>=0 && year2<=2025)))<br>
+{<br>
+printf("THE DIFFERENCE IS OF %d YEARS",year2-year1);<br>
+}<br>
+else <br>
+{<br>
+printf("YOUR ENTERED INVALID DATES ");<br>}<br>
+}<br>
+   <b> THE OUTPUT OF THIS PROGRAM IS:-<br>
+ENTER YOUR DOB BY GIVING SPACES BETWEEN THEM (DD MM YYYY): 09 01 2008<br>
+ENTER CURRENT DATE BY GIVING SPACES BETWEEN THEM (DD MM YYYY): 04 11 2025<br>
+THE DIFFERENCE IS OF 17 YEARS
+</b>
+  </body>
+</html>

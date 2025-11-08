@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    DECISION CONTROL STRUCTURE<br>
+  </head>
+  <body>
+    #include < stdio.h ><br>
+void main()<br>
+{<br>
+int num1,num2,num3;<br>
+printf("ENTER YOUR FIRST NUMBER:");<br>
+scanf("%d",&num1);<br>
+printf("ENTER YOUR SECOND NUMBER:");<br>
+scanf("%d",&num2);<br>
+printf("ENTER YOUR THIRD NUMBER:");<br>
+scanf("%d",&num3);<br>
+if(num1>num2 && num1>num3)<br>
+{<br>
+printf("THE FIRST NUMBER IS GREATER");<br>
+}<br>
+else if(num2>num1 && num2>num3)<br>
+{<br>
+printf("THE SECOND NUMBER IS GREATER");<br>
+}<br>
+else if(num3>num1 && num3>num2)<br>
+{<br>
+printf("THE THIRD NUMBER IS GREATER");<br>
+}<br>
+else if(num1==num2 && num1>num3)<br>
+{<br>
+printf("FIRST AND SECOND NUMBER IS EQUAL AND GREATER THAN THIRD");<br>
+}<br>
+else if(num2==num3 && num2>num1)<br>
+{<br>
+printf("SECOND AND THIRD NUMBER IS EQUAL AND GREATER THAN FIRST");<br>
+}<br>
+else if(num3==num1 && num3>num2)<br>
+{<br>
+printf("THIRD AND FIRST NUMBER IS EQUAL AND GREATER THAN SECOND");<br>
+}<br>
+else if(num1==num2 && num2==num3)<br>
+{<br>
+printf("ALL ARE EQUAL");<br>
+}<br>
+   }<br>
+   <b> THE OUTPUT OF THIS PROGRAM IS:-<br>
+ENTER YOUR FIRST NUMBER:23<br>
+ENTER YOUR SECOND NUMBER:43<br>
+ENTER YOUR THIRD NUMBER:76<br>
+THE THIRD NUMBER IS GREATER<br>
+ENTER YOUR FIRST NUMBER:43<br>
+ENTER YOUR SECOND NUMBER:43<br>
+ENTER YOUR THIRD NUMBER:6<br>
+FIRST AND SECOND NUMBER IS EQUAL AND GREATER THAN THIRD<br>
+</b>
+  </body>
+</html>

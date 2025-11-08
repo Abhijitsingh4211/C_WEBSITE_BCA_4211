@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    DECISION CONTROL STRUCTURE<br>
+  </head>
+  <body>
+    #include < stdio.h ><br>
+void main()<br>
+{<br>
+int length,breadth,what,res;<br>
+printf("ENTER LENGTH OF RECTANGLE IN CM:");<br>
+scanf("%d",&length);<br>
+printf("ENTER BREADTH OF RECTANGLE IN CM:");<br>
+scanf("%d",&breadth);<br>
+printf("1.AREA \n 2.PERIMETER \n ENTER 1 FOR AREA AND 2 FOR PERIMETER");<br>
+scanf("%d",&what);<br>
+if(what==1)<br>
+{<br>
+res=length*breadth;<br>
+printf("THE AREA OF RECTANGLE IS: %d cm",res);<br>
+}<br>
+else if(what==2)<br>
+{<br>
+res=length+breadth;<br>
+printf("THE PERIMETER OF RECTANGLE IS: %d cm",2*res);<br>
+}<br>
+else<br>
+{<br>
+printf("ENTERED WRONG PREFRENCE");<br>
+}<br>
+}<br>
+   <b> THE OUTPUT OF THIS PROGRAM IS:-<br>
+ENTER LENGTH OF RECTANGLE IN CM:42<br>
+ENTER BREADTH OF RECTANGLE IN CM:30<br>
+1.AREA <br>2.PERIMETER <br>ENTER 1 FOR AREA AND 2 FOR PERIMETER:2<br>
+THE PERIMETER OF RECTANGLE IS:144 cm<br>
+ENTER LENGTH OF RECTANGLE IN CM:42<br>
+ENTER BREADTH OF RECTANGLE IN CM:30<br>
+1.AREA <br>2.PERIMETER <br>ENTER 1 FOR AREA AND 2 FOR PERIMETER:1<br>
+THE PERIMETER OF RECTANGLE IS:1260 cm<br>
+</b>
+  </body>
+</html>

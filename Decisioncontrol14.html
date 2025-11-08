@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    DECISION CONTROL STRUCTURE<br>
+  </head>
+  <body>
+    #include < stdio.h ><br>
+void main()<br>
+{<br>
+int days;<br>
+printf("ENTER DAYS TO FIND WHICH MONTH CONTAINS THOSE NUMBERS OF DAYS:");<br>
+scanf("%d",&days);<br>
+if(days==31)<br>
+{<br>
+printf("JANUARY,MARCH,MAY,JULY,AUGUST,OCTOBER,DECEMBER");<br>
+}<br>
+else if(days==30)<br>
+{<br>
+printf("APRIL,JUNE,SEPTEMBER,NOVEMBER");<br>
+}<br>
+else if(days==28)<br>
+{<br>
+printf("FEBRUARY");<br>
+}<br>
+else if(days==29)<br>
+{<br>
+printf("LEAP YEAR FEBRUARY");<br>
+}<br>
+else <br>
+{<br>
+printf("INVALID NUMBER OF DAYS");<br>
+}<br>
+}<br>
+   <b> THE OUTPUT OF THIS PROGRAM IS:-<br>
+ENTER DAYS TO FIND WHICH MONTH CONTAINS THOSE NUMBERS OF DAYS:31<br>
+JANUARY,MARCH,MAY,JULY,AUGUST,OCTOBER,DECEMBER<br>
+ENTER DAYS TO FIND WHICH MONTH CONTAINS THOSE NUMBERS OF DAYS:30<br>
+APRIL,JUNE,SEPTEMBER,NOVEMBER<br>
+ENTER DAYS TO FIND WHICH MONTH CONTAINS THOSE NUMBERS OF DAYS:28<br>
+FEBRUARY<br>
+ENTER DAYS TO FIND WHICH MONTH CONTAINS THOSE NUMBERS OF DAYS:29<br>
+LEAP YEAR FEBRUARY<br>
+ENTER DAYS TO FIND WHICH MONTH CONTAINS THOSE NUMBERS OF DAYS:20<br>
+INVALID NUMBER OF DAYS<br>
+</b>
+  </body>
+</html>

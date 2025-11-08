@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    FUNCTIONS<br>
+  </head>
+  <body>
+    FOR FACRTORIAL:-<br>
+    <pre>
+      #include < stdio.h >
+int num; 
+int factorial();
+void main() 
+{
+    printf("Enter a number: ");
+    scanf("%d",&num);
+    printf("Factorial = %d\n", factorial());
+}
+
+int factorial() 
+{
+    int i, fact=1; // local
+    for(i=1;i<=num;i++)
+        fact*=i;
+    return fact;
+}
+</pre><br>
+FOR REVERSE:-<br>
+<pre>
+  #include < stdio.h >
+int num;
+int reverse();
+void main() 
+{
+    printf("Enter a number: ");
+    scanf("%d",&num);
+    printf("Reverse = %d\n", reverse());
+}
+int reverse() 
+{
+    int rem, rev=0;
+    while(num>0) 
+    {
+        rem=num%10;
+        rev=rev*10+rem;
+        num/=10;
+    }
+    return rev;
+}
+</pre>
+    FOR PALNDROME:-<br>
+    <pre>
+      #include < stdio.h >
+int num;
+int palindrome();
+void main()
+{
+    printf("Enter a number: ");
+    scanf("%d",&num);
+    if(palindrome())
+        printf("Palindrome number\n");
+    else
+        printf("Not a palindrome\n");
+}
+
+int palindrome() 
+{
+    int n=num, rem, rev=0;
+    while(n>0) 
+    {
+        rem=n%10;
+        rev=rev*10+rem;
+        n/=10;
+    }
+    return (rev==num);
+}
+    </pre>
+  FOR PRIME NUMBERS:-<br>
+   <b> THE OUTPUT OF THIS PROGRAM IS:-<br>
+  ENTER 1 NUMBER: 5<br>
+ENTER 2 NUMBER: 10<br>
+ENTER 3 NUMBER: 15<br>
+ENTER 4 NUMBER: 20<br>
+ENTER 5 NUMBER: 25<br>
+ENTER 6 NUMBER: 30<br>
+ENTER 7 NUMBER: 35<br>
+ENTER 8 NUMBER: 40<br>
+ENTER 9 NUMBER: 45<br>
+ENTER 10 NUMBER: 50<br>
+THE SUM OF ENTERED 10 NUMBER IS: 275 </b><br>
+  </body>
+</html>

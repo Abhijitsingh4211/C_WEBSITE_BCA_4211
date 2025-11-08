@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    SINGLE DIMENSION ARRAY
+  </head>
+  <body><br>
+    <pre>
+#include < stdio.h >
+void main() {
+    int arr[5], i, max;
+
+    printf("ENTER 5 VALUES:\n");
+    for(i=0; i<5; i++) {
+        scanf("%d", &arr[i]);
+    }
+
+    max = arr[0];
+    for(i=1; i<5; i++) {
+        if(arr[i] > max)
+            max = arr[i];
+    }
+
+    printf("MAXIMUM VALUE = %d", max);
+}
+</pre>
+<b>THE OUTPUT WILL BE:-<br>
+ENTER 5 VALUES:<br>
+5<br>
+9<br>
+2<br>
+7<br>
+3<br>
+MAXIMUM VALUE = 9<br>
+</b>
+  </body>
+</html>

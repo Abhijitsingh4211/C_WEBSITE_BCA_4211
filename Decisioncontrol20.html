@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    DECISION CONTROL STRUCTURE<br>
+  </head>
+  <body>
+    #include < stdio.h ><br>
+void main() {<br>
+    int year;<br>
+    printf("Enter a year: ");<br>
+    scanf("%d", &year);<br>
+
+    if ((year % 400 == 0) || ((year % 4 == 0) && (year % 100 != 0)))<br> {<br>
+        printf("%d is a leap year", year);<br>
+    }<br> else <br>{<br>
+        printf("%d is not a leap year", year);<br>
+    }<br>
+}<br>
+   <b> THE OUTPUT OF THIS PROGRAM IS:-<br>
+Enter a year: 2024<br>
+2024 is a leap year<br>
+</b>
+  </body>
+</html>

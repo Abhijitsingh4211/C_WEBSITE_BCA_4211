@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    SINGLE DIMENSION ARRAY
+  </head>
+  <body><br>
+    <pre>
+#include < stdio.h >
+void main() {
+    int arr[5], i, num, found = 0;
+
+    printf("ENTER 5 VALUES:\n");
+    for(i=0; i<5; i++) {
+        scanf("%d", &arr[i]);
+    }
+
+    printf("ENTER VALUE TO SEARCH: ");
+    scanf("%d", &num);
+
+    for(i=0; i<5; i++) {
+        if(arr[i] == num) {
+            found = 1;
+            break;
+        }
+    }
+
+    if(found == 1)
+        printf("FOUND\n");
+    else
+        printf("NOT FOUND\n");
+}
+</pre>
+<b>THE OUTPUT WILL BE:-<br>
+ENTER 5 VALUES:<br>
+3<br>
+5<br>
+8<br>
+1<br>
+9<br>
+ENTER VALUE TO SEARCH: 8<br>
+FOUND<br>
+</b>
+  </body>
+</html>

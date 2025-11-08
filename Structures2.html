@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+   STRUCTURE PROGRAMS
+  </head>
+  <body>
+    <pre>
+      #include < stdio.h >
+
+struct employee {
+    int id;
+    char name[30];
+    char designation[30];
+};
+
+void main() {
+    struct employee e[50];
+    int i, n;
+    
+    printf("ENTER NUMBER OF EMPLOYEES (MAX 50): ");
+    scanf("%d", &n);
+    
+    for(i=0; i<n; i++) {
+        printf("\nENTER DETAILS OF EMPLOYEE %d\n", i+1);
+        printf("ID: ");
+        scanf("%d", &e[i].id);
+        printf("NAME: ");
+        scanf("%s", e[i].name);
+        printf("DESIGNATION: ");
+        scanf("%s", e[i].designation);
+    }
+
+    printf("\nNAMES OF ALL EMPLOYEES:\n");
+    for(i=0; i<n; i++) {
+        printf("%s\n", e[i].name);
+    }
+}
+    </pre>
+      <b>THE OUTPUT WILL BE:-<br>
+      ENTER NUMBER OF EMPLOYEES (MAX 50): 3<br>
+ENTER DETAILS OF EMPLOYEE 1<br>
+ID: 1<br>
+NAME: Ankit<br>
+DESIGNATION: Clerk<br>
+ENTER DETAILS OF EMPLOYEE 2<br>
+ID: 2<br>
+NAME: Riya<br>
+DESIGNATION: HR<br>
+ENTER DETAILS OF EMPLOYEE 3<br>
+ID: 3<br>
+NAME: Mohit<br>
+DESIGNATION: Manager<br>
+
+NAMES OF ALL EMPLOYEES:<br>
+Ankit<br>
+Riya<br>
+Mohit<br></b>
+   
+  </body>
+</html>

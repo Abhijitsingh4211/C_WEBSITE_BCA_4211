@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    MULTI DIMENSIONAL ARRAY
+  </head>
+  <body>
+    <pre>
+      #include < stdio.h >
+void main() {
+int i,j,arr1[2][2];
+int k,l,arr2[2][2];
+for(i=0;i<=1;i++)
+{
+for(j=0;j<=1;j++)
+{
+printf("ENTER THE VALUES:");
+scanf("%d",&arr1[i][j]);
+}
+}
+printf("THE MATRIX WILL BE:-");
+printf("\n");
+for(i=0;i<=1;i++)
+{
+for(j=0;j<=1;j++)
+{
+printf(" %d",arr1[i][j]);
+printf(" ");
+}
+printf("\n");
+}
+for(i=0;i<=1;i++)
+{
+for(j=0;j<=1;j++)
+{
+printf("ENTER THE VALUES:");
+scanf("%d",&arr2[i][j]);
+}
+}
+printf("THE MATRIX WILL BE:-");
+printf("\n");
+for(i=0;i<=1;i++)
+{
+for(j=0;j<=1;j++)
+{
+printf(" %d",arr2[i][j]);
+printf(" ");
+}
+printf("\n");
+}
+printf("\n");
+printf("THE ADDITION OF BOTH MATRIX WILL BE:-");
+printf("\n%d %d\n",arr1[0][0]+arr2[0][0],arr1[0][1]+arr2[0][1]);
+printf("%d %d",arr1[1][0]+arr2[1][0],arr1[1][1]+arr2[1][1]);
+}
+    </pre>
+    <b>THE OUTPUT WILL BE:-<br>
+    ENTER THE VALUES: 1<br>
+ENTER THE VALUES: 2<br>
+ENTER THE VALUES: 3<br>
+ENTER THE VALUES: 4<br>
+THE MATRIX WILL BE:<br>
+ 1 2<br>
+ 3 4<br>
+ ENTER THE VALUES: 5<br>
+ ENTER THE VALUES: 6<br>
+ENTER THE VALUES: 7<br>
+ENTER THE VALUES: 8<br>
+THE MATRIX WILL BE:<br>
+ 5 6<br>
+ 7 8<br>
+ THE ADDITION OF BOTH MATRIX WILL BE:-
+6  8
+10 12
+ </b>
+   
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    SINGLE DIMENSION ARRAY
+  </head>
+  <body><br>
+    <pre>
+#include < stdio.h >
+void main()
+{
+    int arr[5],i;
+    printf("ENTER ARRAY ELEMENTS :");
+
+    for ( i = 0; i < 5; i++)
+    {
+        scanf("%d",&arr[i]);
+    }
+    printf("THE ELEMENTS WHICH ARE EVEN :");
+    for(i=0;i<5;i++)
+    {
+        if(arr[i]%2==0)
+            printf("%d ",arr[i]);
+        }
+        return 0;
+    }</pre>
+<b>THE OUTPUT WILL BE:-<br>
+ENTER ARRAY ELEMENTS :1 2 3 4 5<br>
+THE ELEMENTS WHICH ARE EVEN :2 4<br>
+</b>
+  </body>
+</html>

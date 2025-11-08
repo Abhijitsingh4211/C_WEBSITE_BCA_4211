@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    FUNCTIONS<br>
+  </head>
+  <body>
+    <pre>
+      #include < stdio.h >
+
+void add()
+{
+    int a,b;
+    printf("\nEnter two numbers to add: ");
+    scanf("%d %d",&a,&b);
+    printf("Addition = %d\n",a+b);
+}
+
+void subtract() 
+{
+    int a,b;
+    printf("\nEnter two numbers to subtract: ");
+    scanf("%d %d",&a,&b);
+    printf("Subtraction = %d\n",a-b);
+}
+
+void multiply() 
+{
+    int a,b;
+    printf("\nEnter two numbers to multiply: ");
+    scanf("%d %d",&a,&b);
+    printf("Multiplication = %d\n",a*b);
+}
+
+void divide()
+{
+    float a,b;
+    printf("\nEnter two numbers to divide: ");
+    scanf("%f %f",&a,&b);
+    if(b!=0)
+        printf("Division = %.2f\n",a/b);
+    else
+        printf("Division by zero not possible.\n");
+}
+void main() 
+{
+    add();
+    subtract();
+    add();
+    multiply();
+    subtract();
+    multiply();
+    divide();
+    divide();
+    add();
+}
+
+</pre><br>
+    
+   <b> THE OUTPUT OF THIS PROGRAM IS:-<br>
+   Enter two numbers to add: 10 20<br>
+Addition = 30<br>
+
+Enter two numbers to subtract: 50 20<br>
+Subtraction = 30<br>
+
+Enter two numbers to add: 7 8<br>
+Addition = 15<br>
+
+Enter two numbers to multiply: 4 3<br>
+Multiplication = 12<br>
+
+Enter two numbers to subtract: 25 5<br>
+Subtraction = 20<br>
+
+Enter two numbers to multiply: 5 5<br>
+Multiplication = 25<br>
+
+Enter two numbers to divide: 20 4<br>
+Division = 5.00<br>
+
+Enter two numbers to divide: 7 2<br>
+Division = 3.50<br>
+
+Enter two numbers to add: 9 1<br>
+Addition = 10</b><br>
+  </body>
+</html>

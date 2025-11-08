@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    SINGLE DIMENSION ARRAY
+  </head>
+  <body><br>
+    <pre>
+#include < stdio.h >
+void main()
+{
+    int arr[5],arr2[5],i;
+    printf("ENTER ARRAY ELEMENTS :");
+
+    for ( i = 0; i < 5; i++)
+    {
+        scanf("%d",&arr[i]);
+    }
+    for(i=0;i<5;i++)
+    {
+        arr2[i]=arr[i];
+    }
+   printf("\nTHE VALUE IS ASSIGNED TO SECOND ONE");
+   printf("\nTHE FIRST ARRAY VALUES ARE :");
+    for ( i = 0; i < 5; i++)
+    {
+        printf("%d ",arr[i]);
+    }
+    printf("\nTHE SECOND ARRAY VALUES ARE :");
+     for ( i = 0; i < 5; i++)
+    {
+        printf("%d ",arr2[i]);
+    }
+}</pre>
+<b>THE OUTPUT WILL BE:-<br>
+ENTER ARRAY ELEMENTS: 1 2 3 4 5<br>
+THE VALUE IS ASSIGNED TO SECOND ONE<br>
+THE FIRST ARRAY VALUES ARE: 1 2 3 4 5<br> 
+THE SECOND ARRAY VALUES ARE: 1 2 3 4 5<br>
+</b>
+  </body>
+</html>

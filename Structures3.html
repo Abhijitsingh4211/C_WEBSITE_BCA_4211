@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+   STRUCTURE PROGRAMS
+  </head>
+  <body>
+    <pre>
+      #include < stdio.h >
+      #include < string.h >
+
+struct employee {
+    int id;
+    char name[30];
+    char designation[30];
+};
+
+void main() {
+    struct employee e[50];
+    int i, j, n;
+    
+    printf("ENTER NUMBER OF EMPLOYEES (MAX 50): ");
+    scanf("%d", &n);
+    
+    for(i=0; i<n; i++) {
+        printf("\nENTER DETAILS OF EMPLOYEE %d\n", i+1);
+        printf("ID: ");
+        scanf("%d", &e[i].id);
+        printf("NAME: ");
+        scanf("%s", e[i].name);
+        printf("DESIGNATION: ");
+        scanf("%s", e[i].designation);
+    }
+
+    printf("\n%-10s %-20s\n", "EMP.ID", "NAME CHARACTERS");
+    printf("------------------------------------------\n");
+    for(i=0; i<n; i++) {
+        printf("%-10d ", e[i].id);
+        for(j=0; j<strlen(e[i].name); j++) {
+            printf("%c ", e[i].name[j]);
+        }
+        printf("\n");
+    }
+}
+    </pre>
+      <b>THE OUTPUT WILL BE:-<br>
+      ENTER NUMBER OF EMPLOYEES (MAX 50): 2<br>
+ENTER DETAILS OF EMPLOYEE 1<br>
+ID: 11<br>
+NAME: Riya<br>
+DESIGNATION: HR<br>
+ENTER DETAILS OF EMPLOYEE 2<br>
+ID: 12<br>
+NAME: Aman<br>
+DESIGNATION: Clerk<br>
+EMP.ID     NAME CHARACTERS<br>
+------------------------------------------<br>
+11         R i y a <br>
+12         A m a n<br></b>
+   
+  </body>
+</html>

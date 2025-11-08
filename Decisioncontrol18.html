@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    DECISION CONTROL STRUCTURE<br>
+  </head>
+  <body>
+    #include < stdio.h ><br>
+
+void main() {<br>
+    int num, tens, ones;<br>
+
+    printf("Enter a two-digit number: ");<br>
+    scanf("%d", &num);<br>
+
+    if(num < 10 || num > 99) {<br>
+        printf("Please enter a valid two-digit number.");<br>
+        return;<br>
+    }<br>
+
+    tens = num / 10;<br>
+    ones = num % 10;<br>
+    if(tens == 0) printf("zero ");<br>
+    else if(tens == 1) printf("one ");<br>
+    else if(tens == 2) printf("two ");<br>
+    else if(tens == 3) printf("three ");<br>
+    else if(tens == 4) printf("four ");<br>
+    else if(tens == 5) printf("five ");<br>
+    else if(tens == 6) printf("six ");<br>
+    else if(tens == 7) printf("seven ");<br>
+    else if(tens == 8) printf("eight ");<br>
+    else if(tens == 9) printf("nine ");<br>
+    if(ones == 0) printf("zero");<br>
+    else if(ones == 1) printf("one");<br>
+    else if(ones == 2) printf("two");<br>
+    else if(ones == 3) printf("three");<br>
+    else if(ones == 4) printf("four");<br>
+    else if(ones == 5) printf("five");<br>
+    else if(ones == 6) printf("six");<br>
+    else if(ones == 7) printf("seven");<br>
+    else if(ones == 8) printf("eight");<br>
+    else if(ones == 9) printf("nine");<br>
+}
+   <b> THE OUTPUT OF THIS PROGRAM IS:-<br>
+Enter a two-digit number: 50<br>
+five zero<br>
+</b>
+  </body>
+</html>
